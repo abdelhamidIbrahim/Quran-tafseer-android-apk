@@ -1,0 +1,9 @@
+{
+  "versionName": "1.0.10",
+  "versionCode": 11,
+  "publishedAt": "2026-12-10T17:58:00+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-arm64.apk",
+  "sizeBytes": 29842036,
+  "sha256": "5004767824191140b2447805581d9c66185aa2f134475d4057c55701ff96736b",
+  "notes": "تحديث 1.0.10: إصلاحات وتحسينات في القارئ والاختبارات والمكتبة الصوتية."
+}
