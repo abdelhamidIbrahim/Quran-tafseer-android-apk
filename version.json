@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.12",
-  "versionCode": 13,
-  "publishedAt": "2026-12-10T19:23:00+02:00",
+  "versionName": "1.0.13",
+  "versionCode": 14,
+  "publishedAt": "2026-12-10T19:38:57+02:00",
   "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-arm64.apk",
   "sizeBytes": 29949031,
-  "sha256": "11535e8b8e13c19c8d97d9b356b88d7247d3ba9b58b20220f817b3418770f3d8",
-  "notes": "تحديث 1.0.12: أسهم التنقل بقت تحت نص الآية، اليمين للسابقة والشمال للتالية، وخط الآية أصغر درجتين."
+  "sha256": "3cfc809d2ec1c2dd56d36123d3b1431ddb39b7b2bd6d15aa5229090479dd7386",
+  "notes": "تحديث 1.0.13: إصلاح زر التحديث جوه التطبيق، والإصدار بقى معروض صح في «عن التطبيق». ومعاها أسهم التنقل تحت نص الآية وخط أصغر درجتين."
 }
