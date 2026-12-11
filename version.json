@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 19,
-  "publishedAt": "2026-12-11T23:32:00+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.18-arm64.apk",
+  "versionName": "1.0.20",
+  "versionCode": 21,
+  "publishedAt": "2026-12-11T23:55:00+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.20-arm64.apk",
   "sizeBytes": 30844443,
-  "sha256": "bd4e8a09900f1b9019cf2ad1f70ccc0043d1c1001dcd67c601a0722f4235c0b5",
-  "notes": "تحديث 1.0.18: إصلاح صورة مشاركة الآية — كانت بتطلع بمساحة سودة وبمقاس أصغر من اللازم، ودلوقتي البطاقة بتترسم بمقاسها الكامل ١٠٨٠ بكسل من غير أي فراغ. ولو حصل أي خلل في المقاس، التطبيق بيصحّح الصورة قبل ما يشاركها."
+  "sha256": "cc58692408f187ae858198fc21536e0e48fbb14aee97ae3f6bda2e0ed03d6fc1",
+  "notes": "تحديث 1.0.20: بطاقة مشاركة الآية بقت بتترسم على كانفس مباشرة، مش لقطة من الشاشة — المقاس مضمون ١٠٨٠ بكسل عرضًا والطول على قد المحتوى، من غير أي مساحة سودة أو تصغير، ومعاها العدّاد في التذييل بيطابق البنود الظاهرة."
 }
