@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.13",
-  "versionCode": 14,
-  "publishedAt": "2026-12-10T19:38:57+02:00",
+  "versionName": "1.0.14",
+  "versionCode": 15,
+  "publishedAt": "2026-12-11T14:14:20+02:00",
   "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-arm64.apk",
-  "sizeBytes": 29949031,
-  "sha256": "3cfc809d2ec1c2dd56d36123d3b1431ddb39b7b2bd6d15aa5229090479dd7386",
-  "notes": "تحديث 1.0.13: إصلاح زر التحديث جوه التطبيق، والإصدار بقى معروض صح في «عن التطبيق». ومعاها أسهم التنقل تحت نص الآية وخط أصغر درجتين."
+  "sizeBytes": 30778911,
+  "sha256": "ffbcc392447098e53ede6e9d7d910b28bb01929c1a5103aa8486267096953dd1",
+  "notes": "تحديث 1.0.14: زرار «مشاركة النتيجة كصورة» في صفحة نتيجة الاختبار — بطاقة ١٠٨٠×١٣٥٠ فيها اسم المشارك والدرجة والتقدير واسم الاختبار والتاريخ، من غير أي تفاصيل إجابات. ومعاها إصلاح قص سطور المصحف في القراءة."
 }
