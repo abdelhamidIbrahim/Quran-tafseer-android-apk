@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.20",
-  "versionCode": 21,
-  "publishedAt": "2026-12-11T23:55:00+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.20-arm64.apk",
+  "versionName": "1.0.21",
+  "versionCode": 22,
+  "publishedAt": "2026-12-12T00:06:30+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.21-arm64.apk",
   "sizeBytes": 30844443,
-  "sha256": "cc58692408f187ae858198fc21536e0e48fbb14aee97ae3f6bda2e0ed03d6fc1",
-  "notes": "تحديث 1.0.20: بطاقة مشاركة الآية بقت بتترسم على كانفس مباشرة، مش لقطة من الشاشة — المقاس مضمون ١٠٨٠ بكسل عرضًا والطول على قد المحتوى، من غير أي مساحة سودة أو تصغير، ومعاها العدّاد في التذييل بيطابق البنود الظاهرة."
+  "sha256": "7870161f4b348cbdf61859ce61a33d548704ee4909299a629fe32e8874937df0",
+  "notes": "تحديث 1.0.21: بطاقة مشاركة الآية بقت بتترسم على كانفس مباشرة، مش لقطة من الشاشة — العرض ١٠٨٠ بكسل والطول على قد المحتوى، من غير أي مساحة سودة أو تصغير، والتذييل بيقول «بند مختار» لبند واحد و«بنود مختارة» لأكتر، وبالعدد اللي ظاهر فعلًا. والتحديث ده كمان بيوصّل الإصلاحات اللي اتعملت بعد 1.0.16."
 }
