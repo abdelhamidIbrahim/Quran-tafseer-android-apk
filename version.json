@@ -2,7 +2,7 @@
   "versionName": "1.0.17",
   "versionCode": 18,
   "publishedAt": "2026-12-11T22:54:40+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-arm64.apk",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.17-arm64.apk",
   "sizeBytes": 30844443,
   "sha256": "de8ab24d7b1d47461d38c6e80b8435e732c6b82b9c25834226f63f5cddeb08b7",
   "notes": "تحديث 1.0.17: مشاركة الآية من شاشة التدبر — زرار مشاركة تختار منه بنود الآية اللي تتشير معاها (نص الآية والتفسير الميسّر افتراضيًا، والباقي اختياري)، وتخرجها صورة أو نص من غير أي رابط. ومعاها إصلاح المساحة السودة اللي كانت بتظهر تحت صورة المشاركة، والتذييل بقى يقول عدد البنود اللي ظاهرة فعلًا. واسم التطبيق بقى «تدبر آل صالح»، وإصلاح قراءة ملف التحديث نفسه."
