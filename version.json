@@ -1,18 +1,13 @@
 {
-  "versionName": "1.0.33",
-  "versionCode": 34,
-  "publishedAt": "2026-12-14T13:47:01+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.33-arm64.apk",
+  "versionName": "1.0.34",
+  "versionCode": 35,
+  "publishedAt": "2026-12-14T14:02:33+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.34-arm64.apk",
   "sizeBytes": 31336787,
-  "sha256": "e0b0326fa4cd5c212cece829d5344e9f3e7c6922be7f844fe3aa04548bc29e2a",
-  "notes": "رسائل النص الحر بتظهر جوه التطبيق\nعلامة صح بعد ما تخلّص الاختبار\nزرار إعادة الاختبار في النتيجة\nالملف الصوتي بيفتح مرة واحدة\nالإشعارات مفعّلة لكل المستخدمين\nقسم «عن التطبيق» وأيقونة التحديث\nعناوين قصيرة في تفاصيل التحديث",
+  "sha256": "7db096a57a39aed8ee51f029939dd3ae08d06881324672b034f8e7bb1da1e8ec",
+  "notes": "أزرار شاشة النتيجة في سطر واحد\nتعليقات الأزرار اتشالت",
   "notesItems": [
-    "رسائل النص الحر بتظهر جوه التطبيق",
-    "علامة صح بعد ما تخلّص الاختبار",
-    "زرار إعادة الاختبار في النتيجة",
-    "الملف الصوتي بيفتح مرة واحدة",
-    "الإشعارات مفعّلة لكل المستخدمين",
-    "قسم «عن التطبيق» وأيقونة التحديث",
-    "عناوين قصيرة في تفاصيل التحديث"
+    "أزرار شاشة النتيجة في سطر واحد",
+    "تعليقات الأزرار اتشالت"
   ]
 }
