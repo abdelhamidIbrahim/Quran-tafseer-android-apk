@@ -1,13 +1,15 @@
 {
-  "versionName": "1.0.34",
-  "versionCode": 35,
-  "publishedAt": "2026-12-14T14:02:33+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.34-arm64.apk",
-  "sizeBytes": 31336787,
-  "sha256": "7db096a57a39aed8ee51f029939dd3ae08d06881324672b034f8e7bb1da1e8ec",
-  "notes": "أزرار شاشة النتيجة في سطر واحد\nتعليقات الأزرار اتشالت",
+  "versionName": "1.0.35",
+  "versionCode": 36,
+  "publishedAt": "2026-12-14T15:13:32+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.35-arm64.apk",
+  "sizeBytes": 31336815,
+  "sha256": "22b50496c1574421d9a8f8329c44f0f9185e4650da61bf9f398473f4668d0773",
+  "notes": "رسائل الإشعارات: نص حر وتنسيق\nشرح الإجابة مرة واحدة\nنافذة التحديث اتظبطت\nكارت المشاركة: الدرجة ٢/٣",
   "notesItems": [
-    "أزرار شاشة النتيجة في سطر واحد",
-    "تعليقات الأزرار اتشالت"
+    "رسائل الإشعارات: نص حر وتنسيق",
+    "شرح الإجابة مرة واحدة",
+    "نافذة التحديث اتظبطت",
+    "كارت المشاركة: الدرجة ٢/٣"
   ]
 }
