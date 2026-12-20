@@ -1,15 +1,15 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 38,
-  "publishedAt": "2026-12-20T23:16:38+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.1.0-arm64.apk",
+  "versionName": "1.1.1",
+  "versionCode": 39,
+  "publishedAt": "2026-12-20T23:34:55+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.1.1-arm64.apk",
   "sizeBytes": 32075942,
-  "sha256": "c18b26f8e7cdc6d1154e5e15ad7e9604a0b0d40937219138c79cfab5523b0db0",
-  "notes": "موديول الأذكار: أبواب ومواضيع وعدّاد\nشاشة الذكر المفرد و«كمّل من هنا»\nالمسبحة والأوسمة والأشرطة الأسبوعية\nبوابة الاسم قبل أول استخدام",
+  "sha256": "72598ef4cec35f5185c97d24004a88b3a55c3cc7751e18ca75c10c17023f5037",
+  "notes": "شاشة الأذكار بتفتح ومحتواها بينزل من أول مرة\nسبب أي فشل بيظهر بدل ما يتبلع\nإذن الموقع بيطلب فور فتح التاب\nألوان تابات الهيدر",
   "notesItems": [
-    "موديول الأذكار: أبواب ومواضيع وعدّاد",
-    "شاشة الذكر المفرد و«كمّل من هنا»",
-    "المسبحة والأوسمة والأشرطة الأسبوعية",
-    "بوابة الاسم قبل أول استخدام"
+    "شاشة الأذكار بتفتح ومحتواها بينزل من أول مرة",
+    "سبب أي فشل بيظهر بدل ما يتبلع",
+    "إذن الموقع بيطلب فور فتح التاب",
+    "ألوان تابات الهيدر"
   ]
 }
