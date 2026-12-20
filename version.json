@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.36",
-  "versionCode": 37,
-  "publishedAt": "2026-12-20T22:27:07+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.0.36-arm64.apk",
-  "sizeBytes": 31336815,
-  "sha256": "843393dcac7678a842a340ab8e483fff5b3a1f05bc1163446c2d31ac478d376c",
-  "notes": "إصلاح كراش حوارات الإدخال\nالإشعارات: مفيش تكرار والفتح البارد بيوصل صح\nتقليب أسرع للصفحات\nالنص المشكّل بخط المصحف في كل الشاشات",
+  "versionName": "1.1.0",
+  "versionCode": 38,
+  "publishedAt": "2026-12-20T23:16:38+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.1.0-arm64.apk",
+  "sizeBytes": 32075942,
+  "sha256": "c18b26f8e7cdc6d1154e5e15ad7e9604a0b0d40937219138c79cfab5523b0db0",
+  "notes": "موديول الأذكار: أبواب ومواضيع وعدّاد\nشاشة الذكر المفرد و«كمّل من هنا»\nالمسبحة والأوسمة والأشرطة الأسبوعية\nبوابة الاسم قبل أول استخدام",
   "notesItems": [
-    "إصلاح كراش حوارات الإدخال",
-    "الإشعارات: مفيش تكرار والفتح البارد بيوصل صح",
-    "تقليب أسرع للصفحات",
-    "النص المشكّل بخط المصحف في كل الشاشات"
+    "موديول الأذكار: أبواب ومواضيع وعدّاد",
+    "شاشة الذكر المفرد و«كمّل من هنا»",
+    "المسبحة والأوسمة والأشرطة الأسبوعية",
+    "بوابة الاسم قبل أول استخدام"
   ]
 }
