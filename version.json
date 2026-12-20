@@ -1,15 +1,15 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 39,
-  "publishedAt": "2026-12-20T23:34:55+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.1.1-arm64.apk",
-  "sizeBytes": 32075942,
-  "sha256": "72598ef4cec35f5185c97d24004a88b3a55c3cc7751e18ca75c10c17023f5037",
-  "notes": "شاشة الأذكار بتفتح ومحتواها بينزل من أول مرة\nسبب أي فشل بيظهر بدل ما يتبلع\nإذن الموقع بيطلب فور فتح التاب\nألوان تابات الهيدر",
+  "versionName": "1.3.1",
+  "versionCode": 43,
+  "publishedAt": "2026-12-21T00:14:57+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.3.1-arm64.apk",
+  "sizeBytes": 32140782,
+  "sha256": "31fe5e74e49786d20bfb73064663cf2e799594ab0ff8dcda9c11c630b3d7ba47",
+  "notes": "لفة الشكل الكاملة: ألوان وخطوط وأيقونات\nشاشة تحميل بالبروجرس وإذن الموقع فورًا\nصوت الضغطة والنبضة\nالمواضيع وتقدمي",
   "notesItems": [
-    "شاشة الأذكار بتفتح ومحتواها بينزل من أول مرة",
-    "سبب أي فشل بيظهر بدل ما يتبلع",
-    "إذن الموقع بيطلب فور فتح التاب",
-    "ألوان تابات الهيدر"
+    "لفة الشكل الكاملة: ألوان وخطوط وأيقونات",
+    "شاشة تحميل بالبروجرس وإذن الموقع فورًا",
+    "صوت الضغطة والنبضة",
+    "المواضيع وتقدمي"
   ]
 }
