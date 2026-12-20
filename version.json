@@ -1,14 +1,13 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 51,
-  "publishedAt": "2026-12-21T01:13:58+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.6.0-arm64.apk",
-  "sizeBytes": 32288450,
-  "sha256": "a62a4578159bfe94b5de3dc6c085712427adbf5a39e937d9cef8a8e59288cc8d",
-  "notes": "صوت الضغطة بقى من أصوات إشعارات الموبايل (تختاره من الإعدادات)\nترتيب الأبواب بالحالة وكارت واحد للباب\nإصلاح شريط التقدم والاحتفال وتحميل المواضيع",
+  "versionName": "1.6.2",
+  "versionCode": 53,
+  "publishedAt": "2026-12-21T01:16:11+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.6.2-arm64.apk",
+  "sizeBytes": 32288446,
+  "sha256": "915f49c99bdee79b96ba8ab6a274d2353955efbb3f0fa643e5d63401387432d1",
+  "notes": "إصلاح أذكار الحاجة (كانت بترجع ٠ ذكر)\nزر تحميل/تحديث واحد في هيدر تاب الأذكار",
   "notesItems": [
-    "صوت الضغطة بقى من أصوات إشعارات الموبايل (تختاره من الإعدادات)",
-    "ترتيب الأبواب بالحالة وكارت واحد للباب",
-    "إصلاح شريط التقدم والاحتفال وتحميل المواضيع"
+    "إصلاح أذكار الحاجة (كانت بترجع ٠ ذكر)",
+    "زر تحميل/تحديث واحد في هيدر تاب الأذكار"
   ]
 }
