@@ -1,13 +1,14 @@
 {
-  "versionName": "1.7.1",
-  "versionCode": 62,
-  "publishedAt": "2026-12-21T11:42:36+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.1-arm64.apk",
-  "sizeBytes": 32288806,
-  "sha256": "fe9566ab494a5e5a7b3398010b2c04cc7870ef27c45f402c3cd24c21adbd55d2",
-  "notes": "مشاركة الذكر صورة PNG بخط المصحف\nأو نص لو الصورة فشلت",
+  "versionName": "1.7.2",
+  "versionCode": 63,
+  "publishedAt": "2026-12-21T12:08:56+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.2-arm64.apk",
+  "sizeBytes": 32288802,
+  "sha256": "cd0ddb11a76d556c9eb77ee0f22d8262ff82be46289d7d2ed27a62db253194cd",
+  "notes": "صورة المشاركة بقت حادة (رسم بالكانفاس)\nالأسهم في مكانها الصح ونوافذ الأذكار زي الويب\nسويتش العدّاد ذهبي وأيقونة الباب باينة",
   "notesItems": [
-    "مشاركة الذكر صورة PNG بخط المصحف",
-    "أو نص لو الصورة فشلت"
+    "صورة المشاركة بقت حادة (رسم بالكانفاس)",
+    "الأسهم في مكانها الصح ونوافذ الأذكار زي الويب",
+    "سويتش العدّاد ذهبي وأيقونة الباب باينة"
   ]
 }
