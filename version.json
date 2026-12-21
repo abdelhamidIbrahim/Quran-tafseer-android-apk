@@ -1,13 +1,15 @@
 {
-  "versionName": "1.6.2",
-  "versionCode": 53,
-  "publishedAt": "2026-12-21T01:16:11+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.6.2-arm64.apk",
-  "sizeBytes": 32288446,
-  "sha256": "915f49c99bdee79b96ba8ab6a274d2353955efbb3f0fa643e5d63401387432d1",
-  "notes": "إصلاح أذكار الحاجة (كانت بترجع ٠ ذكر)\nزر تحميل/تحديث واحد في هيدر تاب الأذكار",
+  "versionName": "1.6.6",
+  "versionCode": 57,
+  "publishedAt": "2026-12-21T09:59:05+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.6.6-arm64.apk",
+  "sizeBytes": 32288690,
+  "sha256": "fc89600b246e132800b44bd383b9ba61f8f848705a4e9c5393b880514a3f1187",
+  "notes": "الأبواب المكتملة بعلامة صح وأسهم تنقل وشاشة إتمام\nأذكار الحاجة اتحلّت من الجذر\n٣ أصوات جوه التطبيق + اهتزاز\nإشعارات الجدولة اتصلحت (تذكيرات بتوصل في وقتها)",
   "notesItems": [
-    "إصلاح أذكار الحاجة (كانت بترجع ٠ ذكر)",
-    "زر تحميل/تحديث واحد في هيدر تاب الأذكار"
+    "الأبواب المكتملة بعلامة صح وأسهم تنقل وشاشة إتمام",
+    "أذكار الحاجة اتحلّت من الجذر",
+    "٣ أصوات جوه التطبيق + اهتزاز",
+    "إشعارات الجدولة اتصلحت (تذكيرات بتوصل في وقتها)"
   ]
 }
