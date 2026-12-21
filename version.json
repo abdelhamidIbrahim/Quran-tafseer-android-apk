@@ -1,15 +1,13 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 61,
-  "publishedAt": "2026-12-21T11:32:47+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.0-arm64.apk",
-  "sizeBytes": 32288734,
-  "sha256": "9cf57dc67e5e2fa52c5e546384924e2bda0025b50b200f441bd5699b365b9792",
-  "notes": "تاب واحد «أذكار اليوم والليلة» والمسبحة بقت جوه الأذكار اليومية\nمواضيع ملوّنة وكروت بأيقونات وسحب بين الأذكار\nمفتاح عدّاد على كارت الذكر وزر مشاركة\nتقدمي بإجمالي المسبحة",
+  "versionName": "1.7.1",
+  "versionCode": 62,
+  "publishedAt": "2026-12-21T11:42:36+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.1-arm64.apk",
+  "sizeBytes": 32288806,
+  "sha256": "fe9566ab494a5e5a7b3398010b2c04cc7870ef27c45f402c3cd24c21adbd55d2",
+  "notes": "مشاركة الذكر صورة PNG بخط المصحف\nأو نص لو الصورة فشلت",
   "notesItems": [
-    "تاب واحد «أذكار اليوم والليلة» والمسبحة بقت جوه الأذكار اليومية",
-    "مواضيع ملوّنة وكروت بأيقونات وسحب بين الأذكار",
-    "مفتاح عدّاد على كارت الذكر وزر مشاركة",
-    "تقدمي بإجمالي المسبحة"
+    "مشاركة الذكر صورة PNG بخط المصحف",
+    "أو نص لو الصورة فشلت"
   ]
 }
