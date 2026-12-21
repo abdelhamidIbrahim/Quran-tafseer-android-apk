@@ -1,14 +1,15 @@
 {
-  "versionName": "1.7.2",
-  "versionCode": 63,
-  "publishedAt": "2026-12-21T12:08:56+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.2-arm64.apk",
-  "sizeBytes": 32288802,
-  "sha256": "cd0ddb11a76d556c9eb77ee0f22d8262ff82be46289d7d2ed27a62db253194cd",
-  "notes": "صورة المشاركة بقت حادة (رسم بالكانفاس)\nالأسهم في مكانها الصح ونوافذ الأذكار زي الويب\nسويتش العدّاد ذهبي وأيقونة الباب باينة",
+  "versionName": "1.7.7",
+  "versionCode": 68,
+  "publishedAt": "2026-12-21T12:42:03+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.7.7-arm64.apk",
+  "sizeBytes": 32748086,
+  "sha256": "083475487a7886df24ebe3d1a93aafea7660f2bfabf50ebbfa011d89ce3d77b7",
+  "notes": "تذكيرات الأذكار لكل صلاة (إعدادات كاملة)\nسويتش إظهار المراجع في صورة المشاركة\nالفضل قبل المصدر والمحاذاة من اليمين\nإصلاحات كارت المشاركة والصفحات",
   "notesItems": [
-    "صورة المشاركة بقت حادة (رسم بالكانفاس)",
-    "الأسهم في مكانها الصح ونوافذ الأذكار زي الويب",
-    "سويتش العدّاد ذهبي وأيقونة الباب باينة"
+    "تذكيرات الأذكار لكل صلاة (إعدادات كاملة)",
+    "سويتش إظهار المراجع في صورة المشاركة",
+    "الفضل قبل المصدر والمحاذاة من اليمين",
+    "إصلاحات كارت المشاركة والصفحات"
   ]
 }
