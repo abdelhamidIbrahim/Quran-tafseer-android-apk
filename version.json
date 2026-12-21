@@ -1,14 +1,14 @@
 {
-  "versionName": "1.8.1",
-  "versionCode": 72,
-  "publishedAt": "2026-12-21T19:50:47+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.1-arm64.apk",
-  "sizeBytes": 32748054,
-  "sha256": "78f07abc924c6efd54e4fe68710fdd7be1738564be089348fcd26744afe1e0ca",
-  "notes": "الوضع الليلي لموديول الأذكار كله (النهاري زي ما هو)\nأرقام المصادر بتتقرأ صح (٢/١١٧٨)\nنص الذكر في كارت المشاركة بقى متوسّط فعلًا",
+  "versionName": "1.8.2",
+  "versionCode": 73,
+  "publishedAt": "2026-12-21T20:16:14+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.2-arm64.apk",
+  "sizeBytes": 32813590,
+  "sha256": "366676a6e9c84de2129499cc75beaf189f490c2ab80b1ba1eea8ffdcae75867d",
+  "notes": "الوضع الليلي اتكمّل في تاب تقديمي والمسبحة\nنسب التقدم اتصلحت (كانت ١٠٠٪ لكل باب و٢٨٩٪ للإجمالي)\nترويسة صفحة المصحف بقت أوضح في الوضع الليلي",
   "notesItems": [
-    "الوضع الليلي لموديول الأذكار كله (النهاري زي ما هو)",
-    "أرقام المصادر بتتقرأ صح (٢/١١٧٨)",
-    "نص الذكر في كارت المشاركة بقى متوسّط فعلًا"
+    "الوضع الليلي اتكمّل في تاب تقديمي والمسبحة",
+    "نسب التقدم اتصلحت (كانت ١٠٠٪ لكل باب و٢٨٩٪ للإجمالي)",
+    "ترويسة صفحة المصحف بقت أوضح في الوضع الليلي"
   ]
 }
