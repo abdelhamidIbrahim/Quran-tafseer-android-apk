@@ -1,14 +1,14 @@
 {
-  "versionName": "1.8.3",
-  "versionCode": 74,
-  "publishedAt": "2026-12-22T14:21:49+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.3-arm64.apk",
-  "sizeBytes": 32879126,
-  "sha256": "ead92e27e809c232fd9d4d2a231904ca196f481d505a1e969aef6a528cd42b53",
-  "notes": "تقدم المجموعة جوه تقديمي: المركز والميداليات وترتيب الأجهزة\nالاسم لافتة إجبارية أول ما تفتح التطبيق\nتذكيرات الأذكار بأسمائها والمساء بيبدأ من العصر",
+  "versionName": "1.8.4",
+  "versionCode": 75,
+  "publishedAt": "2026-12-22T15:28:39+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.4-arm64.apk",
+  "sizeBytes": 32879234,
+  "sha256": "68353111873470f751be42ad5094d58b1f9a345a759c6860a2e5e67c4263ca85",
+  "notes": "هيدر الأذكار بسطر واحد والسويتش جوه الهيدر\nالمساء بيبدأ من العصر وشرائط في المسبحة\nأسماء التابات وتحديث المحتوى عند الطلب",
   "notesItems": [
-    "تقدم المجموعة جوه تقديمي: المركز والميداليات وترتيب الأجهزة",
-    "الاسم لافتة إجبارية أول ما تفتح التطبيق",
-    "تذكيرات الأذكار بأسمائها والمساء بيبدأ من العصر"
+    "هيدر الأذكار بسطر واحد والسويتش جوه الهيدر",
+    "المساء بيبدأ من العصر وشرائط في المسبحة",
+    "أسماء التابات وتحديث المحتوى عند الطلب"
   ]
 }
