@@ -1,14 +1,14 @@
 {
-  "versionName": "1.8.2",
-  "versionCode": 73,
-  "publishedAt": "2026-12-21T20:16:14+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.2-arm64.apk",
-  "sizeBytes": 32813590,
-  "sha256": "366676a6e9c84de2129499cc75beaf189f490c2ab80b1ba1eea8ffdcae75867d",
-  "notes": "الوضع الليلي اتكمّل في تاب تقديمي والمسبحة\nنسب التقدم اتصلحت (كانت ١٠٠٪ لكل باب و٢٨٩٪ للإجمالي)\nترويسة صفحة المصحف بقت أوضح في الوضع الليلي",
+  "versionName": "1.8.3",
+  "versionCode": 74,
+  "publishedAt": "2026-12-22T14:21:49+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.3-arm64.apk",
+  "sizeBytes": 32879126,
+  "sha256": "ead92e27e809c232fd9d4d2a231904ca196f481d505a1e969aef6a528cd42b53",
+  "notes": "تقدم المجموعة جوه تقديمي: المركز والميداليات وترتيب الأجهزة\nالاسم لافتة إجبارية أول ما تفتح التطبيق\nتذكيرات الأذكار بأسمائها والمساء بيبدأ من العصر",
   "notesItems": [
-    "الوضع الليلي اتكمّل في تاب تقديمي والمسبحة",
-    "نسب التقدم اتصلحت (كانت ١٠٠٪ لكل باب و٢٨٩٪ للإجمالي)",
-    "ترويسة صفحة المصحف بقت أوضح في الوضع الليلي"
+    "تقدم المجموعة جوه تقديمي: المركز والميداليات وترتيب الأجهزة",
+    "الاسم لافتة إجبارية أول ما تفتح التطبيق",
+    "تذكيرات الأذكار بأسمائها والمساء بيبدأ من العصر"
   ]
 }
