@@ -1,13 +1,13 @@
 {
-  "versionName": "1.8.5",
-  "versionCode": 76,
-  "publishedAt": "2026-12-22T15:50:49+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.5-arm64.apk",
+  "versionName": "1.8.6",
+  "versionCode": 77,
+  "publishedAt": "2026-12-22T16:25:33+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.6-arm64.apk",
   "sizeBytes": 32879234,
-  "sha256": "d18854220d6ef40860e0271914e6456328e6e8868347889395004520849d34df",
-  "notes": "إجماليات تقدم المجموعة بقت من الإحصاءات الصح\nسطر مصغّر للسويتش تحت التابات",
+  "sha256": "ea7ecc723707b40ed9251772cfa946a2735876bade82ac2e3d596de4169099ab",
+  "notes": "الإجماليان اتنقلوا تحت المسبحة\nإشعارات الأذكار بتبدأ بالاسم الأول",
   "notesItems": [
-    "إجماليات تقدم المجموعة بقت من الإحصاءات الصح",
-    "سطر مصغّر للسويتش تحت التابات"
+    "الإجماليان اتنقلوا تحت المسبحة",
+    "إشعارات الأذكار بتبدأ بالاسم الأول"
   ]
 }
