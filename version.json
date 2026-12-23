@@ -1,13 +1,12 @@
 {
-  "versionName": "1.8.7",
-  "versionCode": 78,
-  "publishedAt": "2026-12-23T17:43:42+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.7-arm64.apk",
+  "versionName": "1.8.8",
+  "versionCode": 79,
+  "publishedAt": "2026-12-23T18:29:36+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.8-arm64.apk",
   "sizeBytes": 32950146,
-  "sha256": "78d5a9f4fd72ff61377cc167afe2f7238f5ae8f791dc22800fdf5740efe54f51",
-  "notes": "التطبيق بقى يقرا إعدادات الأذكار من شاشة الإدارة\nأيقونات أذكار الحاجة بقت مناسبة لكل تصنيف",
+  "sha256": "d1ba83c928167216384ff60cf20ad53f07416b1d84a142c35a1282e6580d79bb",
+  "notes": "إصلاح اسم المستخدم واسم الصلاة في عناوين التذكيرات",
   "notesItems": [
-    "التطبيق بقى يقرا إعدادات الأذكار من شاشة الإدارة",
-    "أيقونات أذكار الحاجة بقت مناسبة لكل تصنيف"
+    "إصلاح اسم المستخدم واسم الصلاة في عناوين التذكيرات"
   ]
 }
