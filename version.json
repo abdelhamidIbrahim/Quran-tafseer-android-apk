@@ -1,12 +1,14 @@
 {
-  "versionName": "1.8.8",
-  "versionCode": 79,
-  "publishedAt": "2026-12-23T18:29:36+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.8.8-arm64.apk",
-  "sizeBytes": 32950146,
-  "sha256": "d1ba83c928167216384ff60cf20ad53f07416b1d84a142c35a1282e6580d79bb",
-  "notes": "إصلاح اسم المستخدم واسم الصلاة في عناوين التذكيرات",
+  "versionName": "1.9.15",
+  "versionCode": 96,
+  "publishedAt": "2026-12-26T22:32:03+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.9.15-arm64.apk",
+  "sizeBytes": 33016146,
+  "sha256": "5dcc1d2709726cdb7182bb089ce87a80f1cf5b83dff003e56f93c99bd311aba6",
+  "notes": "«+N آخرين» في لوحة المستويات بقت جاية من السيرفر (حقل more)\n«مركزك» في لوحة المستويات بتتقرأ من السيرفر (me.place)\nالمستوى اللي نسبته ٠٪ مالوش مركز ولا ميدالية",
   "notesItems": [
-    "إصلاح اسم المستخدم واسم الصلاة في عناوين التذكيرات"
+    "«+N آخرين» في لوحة المستويات بقت جاية من السيرفر (حقل more)",
+    "«مركزك» في لوحة المستويات بتتقرأ من السيرفر (me.place)",
+    "المستوى اللي نسبته ٠٪ مالوش مركز ولا ميدالية"
   ]
 }
