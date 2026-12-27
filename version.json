@@ -1,14 +1,14 @@
 {
-  "versionName": "1.9.15",
-  "versionCode": 96,
-  "publishedAt": "2026-12-26T22:32:41+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.9.15-arm64.apk",
-  "sizeBytes": 33016146,
-  "sha256": "5dcc1d2709726cdb7182bb089ce87a80f1cf5b83dff003e56f93c99bd311aba6",
-  "notes": "«+N آخرين» في لوحة المستويات بقت جاية من السيرفر (حقل more)\n«مركزك» في لوحة المستويات بتتقرأ من السيرفر (me.place)\nالمستوى اللي نسبته ٠٪ مالوش مركز ولا ميدالية",
+  "versionName": "1.9.18",
+  "versionCode": 99,
+  "publishedAt": "2026-12-27T15:25:00+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-release-1.9.18-arm64.apk",
+  "sizeBytes": 33016150,
+  "sha256": "1fe2bf94f4beb916e86e5b4ee5e3f874e9664973ba91507a525aa9a8273af7d0",
+  "notes": "بارات المصحف بقت فوق الصفحة من غير ما تتصغر\nإصلاح عدادات المسبحة اللي كانت بتزيد لوحدها\nنسخة التطبيق في الأجهزة المتصلة بقت تظهر صح",
   "notesItems": [
-    "«+N آخرين» في لوحة المستويات بقت جاية من السيرفر (حقل more)",
-    "«مركزك» في لوحة المستويات بتتقرأ من السيرفر (me.place)",
-    "المستوى اللي نسبته ٠٪ مالوش مركز ولا ميدالية"
+    "بارات المصحف بقت فوق الصفحة من غير ما تتصغر",
+    "إصلاح عدادات المسبحة اللي كانت بتزيد لوحدها",
+    "نسخة التطبيق في الأجهزة المتصلة بقت تظهر صح"
   ]
 }
