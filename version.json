@@ -1,9 +1,9 @@
 {
-  "versionName": "1.9.20",
-  "versionCode": 101,
-  "publishedAt": "2026-12-29T22:24:00+02:00",
-  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-1.9.20-arm64.apk",
-  "sizeBytes": 33081690,
-  "sha256": "634ab3b714a311fa395c5f09ea5625c4ba00a418b268b21f11a78f0a9b328270",
-  "notes": "التطبيق بقى يمشي على صلاحيات المجموعات — التابات والمكتبات الممنوعة بتختفي حسب حسابك."
+  "versionName": "1.9.21",
+  "versionCode": 102,
+  "publishedAt": "2026-12-30T00:09:00+02:00",
+  "apkUrl": "https://raw.githubusercontent.com/abdelhamidIbrahim/Quran-tafseer-android-apk/main/tafsir-1.9.21-arm64.apk",
+  "sizeBytes": 33081774,
+  "sha256": "96fdbd7888e3271472fa9fae2713030cc2f877bb94c5e9933eecc64cbeb0f3d0",
+  "notes": "أوفلاين كامل: نتائج الاختبارات ولوحة المستويات وتحليل الآيات المحفوظة بتتخزن على الجهاز، والبحث في المصحف شغال من غير نت.\nتخطي في الأذكار بيتسجل تم، بحث الاختبارات بقى في الهيدر، والتحديث بيستكمل التنزيل ومش بيتلغي غير بـ«إلغاء»."
 }
